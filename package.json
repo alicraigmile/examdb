@@ -52,7 +52,7 @@
     "jquery-tablesort": "0.0.11",
     "moment": "^2.31.0",
     "morgan": "^1.12.1",
-    "pg": "^7.6.0",
+    "pg": "^8.23.1",
     "pg-hstore": "^2.3.2",
     "pg-promise": "^11.5.5",
     "prettier": "^1.13.7",
